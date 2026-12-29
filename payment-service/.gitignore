@@ -1,0 +1,24 @@
+# Secrets & Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local SQLite / temp files
+*.db
+*.sqlite3
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
